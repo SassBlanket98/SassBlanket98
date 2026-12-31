@@ -6,4 +6,6 @@ I direct AI coding agents to do the implementation. I own the requirements, the 
 - [local-llm-bench](https://github.com/SassBlanket98/local-llm-bench): benchmarks local models as coding workers on a 16 GB GPU. Every task is graded by code.
 - [onyx-pipeline](https://github.com/SassBlanket98/onyx-pipeline): runs a small local assistant's coding jobs through plan, build, verify and review stages, and stops for my approval after the plan by default.
 
+Live sites I built and host: [sarahmare.co.za](https://sarahmare.co.za) for a pro off-road cyclist and coach, and [hillskills.co.za](https://hillskills.co.za) for a mountain bike coaching business.
+
 Portfolio and CV: https://portfolio.automatism.co.za
